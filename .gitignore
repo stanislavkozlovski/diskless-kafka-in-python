@@ -1,0 +1,13 @@
+todo.txt
+__pycache__/
+.venv/
+.idea/
+.setup/
+.load-hardness/
+plans/
+loadtest/RUN_NOTES.md
+loadtest/PUBLIC_S3_DEMO.md
+loadtest/COMPACTOR_RUN_NOTES.md
+.verification-run/
+leaderless-log-protocol/
+oxia-server/

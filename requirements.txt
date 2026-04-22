@@ -1,0 +1,3 @@
+# Runtime dependencies for the broker, compactor, and load-test helpers.
+oxia==0.2.1
+boto3
